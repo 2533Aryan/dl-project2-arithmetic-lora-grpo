@@ -1,0 +1,13 @@
+python reward.py
+python prepare.py --seed 42
+python predict.py frozen --out runs/frozen
+python sft.py --epochs 3 --seed 42 --batch 8
+python grpo.py --out runs/uniform --steps 60 --arm uniform --seed 42
+python predict.py validate --out runs/uniform/step_15_val --adapter runs/uniform/step_15
+python predict.py validate --out runs/uniform/step_30_val --adapter runs/uniform/step_30
+python predict.py validate --out runs/uniform/step_60_val --adapter runs/uniform/step_60
+python grpo.py --out runs/weighted --steps 60 --arm weighted --seed 42
+python predict.py validate --out runs/weighted/step_15_val --adapter runs/weighted/step_15
+python predict.py validate --out runs/weighted/step_30_val --adapter runs/weighted/step_30
+python predict.py validate --out runs/weighted/step_60_val --adapter runs/weighted/step_60
+python predict.py submit --adapter runs/final/adapter --out runs/final

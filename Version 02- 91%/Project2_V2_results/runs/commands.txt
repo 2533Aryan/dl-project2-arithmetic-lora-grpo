@@ -1,0 +1,17 @@
+python reward.py
+python prepare.py --out runs/quick/prepare --per-type 25 --rounds 1 --batch 15 --seed 42
+python sft.py --out runs/quick/sft --prep runs/quick/prepare --per-type 25 --epochs 1 --batch 6 --lr 0.0002 --seed 42
+python grpo.py --out runs/quick/grpo --sft runs/quick/sft/adapter --arm uniform --steps 3 --seed 42
+python predict.py validate --out runs/quick/grpo/step_3_val --adapter runs/quick/grpo/step_3
+python prepare.py --seed 42
+python predict.py frozen --out runs/frozen
+python sft.py --epochs 4 --seed 42 --batch 8
+python grpo.py --out runs/uniform --steps 120 --arm uniform --seed 42
+python predict.py validate --out runs/uniform/step_15_val --adapter runs/uniform/step_15
+python predict.py validate --out runs/uniform/step_60_val --adapter runs/uniform/step_60
+python predict.py validate --out runs/uniform/step_120_val --adapter runs/uniform/step_120
+python grpo.py --out runs/focused --steps 120 --arm focused --seed 42
+python predict.py validate --out runs/focused/step_15_val --adapter runs/focused/step_15
+python predict.py validate --out runs/focused/step_60_val --adapter runs/focused/step_60
+python predict.py validate --out runs/focused/step_120_val --adapter runs/focused/step_120
+python predict.py submit --adapter runs/final/adapter --out runs/final

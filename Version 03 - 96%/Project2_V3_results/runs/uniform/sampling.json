@@ -1,0 +1,6 @@
+{
+  "arm": "uniform",
+  "unique_train_rows": 1800,
+  "pool_size": 1800,
+  "product_rows": 300
+}

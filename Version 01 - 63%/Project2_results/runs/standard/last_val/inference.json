@@ -1,0 +1,19 @@
+{
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.18",
+  "cuda": "13.0",
+  "peak_allocated_gib": 0.9922852516174316,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "prompt": "Calculate {expression}. Use standard order of operations. Reply with only one line in the format FINAL: <integer>.",
+  "seconds": 9.682807098000012,
+  "max_new_tokens": 16,
+  "batch": 16,
+  "do_sample": false,
+  "num_beams": 1,
+  "num_return_sequences": 1,
+  "parser_sha256": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db",
+  "script_sha256": "c7d34064799e27f31c10460822a90e6cf13f9f4af9099e9e34dda6e1f75233b5",
+  "adapter_sha256": "57e0618b3b0cdf9afd712d5332f36418791ae792786ff30f5f69c42abbfd6daa"
+}

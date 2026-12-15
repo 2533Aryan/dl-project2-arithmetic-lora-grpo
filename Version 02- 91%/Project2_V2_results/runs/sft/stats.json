@@ -1,0 +1,48 @@
+{
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.18",
+  "cuda": "13.0",
+  "peak_allocated_gib": 2.9122934341430664,
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "trainable_parameters": 955392,
+  "batch": 8,
+  "seed": 42,
+  "lr": 0.0001,
+  "requested_epochs": 4,
+  "training_rows": 1800,
+  "max_batches": 0,
+  "best_epoch": 2,
+  "seconds": 169.91319409000005,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.00915055526786564,
+      "steps": 225,
+      "accuracy": 0.9233333333333333,
+      "train_seconds": 43.46835003900003
+    },
+    {
+      "epoch": 2,
+      "loss": 0.00032653840503492414,
+      "steps": 225,
+      "accuracy": 0.9266666666666666,
+      "train_seconds": 85.45143271500001
+    },
+    {
+      "epoch": 3,
+      "loss": 0.00025596685900925354,
+      "steps": 225,
+      "accuracy": 0.92,
+      "train_seconds": 127.35751105400004
+    },
+    {
+      "epoch": 4,
+      "loss": 0.0006718516420377037,
+      "steps": 225,
+      "accuracy": 0.8966666666666666,
+      "train_seconds": 169.91319409000005
+    }
+  ]
+}

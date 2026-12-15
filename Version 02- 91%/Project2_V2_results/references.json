@@ -1,0 +1,99 @@
+{
+  "source": "Earlier Colab run, runs/comparison.csv and validation.jsonl files",
+  "checksums": {
+    "reward.py": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db",
+    "train.csv": "091ec0cc4610cdcc061d90d5e816e4de31111988b66d01bc0e3e21f4ba3a10c6",
+    "validation.csv": "0c2139d34d23c79f4ba95cef71052e0a715ee4f5d57afa69df458c29d7916731",
+    "test.csv": "f2ecb6f6767e261ddc1e568c4621814af67b9ae1ed87b235e5419ad798da5896",
+    "sample_submission.csv": "8ed3e0255c3d571a26ee80f5bae8130816a1700147b72400639697ecf9c478e8"
+  },
+  "baseline": {
+    "Frozen, course prompt": {
+      "all": {
+        "correct": 140,
+        "total": 300,
+        "accuracy": 0.4666666666666667,
+        "invalid": 2
+      },
+      "easy": {
+        "correct": 95,
+        "total": 100,
+        "accuracy": 0.95,
+        "invalid": 1
+      },
+      "medium": {
+        "correct": 42,
+        "total": 100,
+        "accuracy": 0.42,
+        "invalid": 1
+      },
+      "hard": {
+        "correct": 3,
+        "total": 100,
+        "accuracy": 0.03,
+        "invalid": 0
+      }
+    },
+    "Supplied GRPO": {
+      "all": {
+        "correct": 141,
+        "total": 300,
+        "accuracy": 0.47,
+        "invalid": 0
+      },
+      "easy": {
+        "correct": 96,
+        "total": 100,
+        "accuracy": 0.96,
+        "invalid": 0
+      },
+      "medium": {
+        "correct": 43,
+        "total": 100,
+        "accuracy": 0.43,
+        "invalid": 0
+      },
+      "hard": {
+        "correct": 2,
+        "total": 100,
+        "accuracy": 0.02,
+        "invalid": 0
+      }
+    },
+    "V1, direct answer GRPO": {
+      "all": {
+        "correct": 197,
+        "total": 300,
+        "accuracy": 0.6566666666666666,
+        "invalid": 0
+      },
+      "easy": {
+        "correct": 100,
+        "total": 100,
+        "accuracy": 1.0,
+        "invalid": 0
+      },
+      "medium": {
+        "correct": 79,
+        "total": 100,
+        "accuracy": 0.79,
+        "invalid": 0
+      },
+      "hard": {
+        "correct": 18,
+        "total": 100,
+        "accuracy": 0.18,
+        "invalid": 0
+      }
+    }
+  },
+  "v1_by_group": {
+    "+": 50,
+    "-": 50,
+    "*": 49,
+    "+*": 30,
+    "(-)*": 14,
+    "*-": 4
+  },
+  "v1_correct": 197
+}

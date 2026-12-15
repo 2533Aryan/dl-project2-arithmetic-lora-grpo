@@ -1,0 +1,7 @@
+Expression type,V1 correct,V2 SFT correct,V2 GRPO correct,Total
+a + b,50,50,50,50
+a - b,50,50,50,50
+a * b,49,50,50,50
+a + b * c,30,49,49,50
+(a - b) * c,14,49,49,50
+a * b - c,4,30,33,50

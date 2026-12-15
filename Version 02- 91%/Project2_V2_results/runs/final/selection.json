@@ -1,0 +1,17 @@
+{
+  "method": "V2 full GRPO, uniform, step 60",
+  "adapter": "runs/uniform/step_60",
+  "validation": {
+    "method": "V2 full GRPO, uniform, step 60",
+    "all": 0.9366666666666666,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.82,
+    "invalid": 0,
+    "correct": 281
+  },
+  "adapter_sha256": "33d719348966b2722267f599a6a085c0783bd73f79754458a11d3e878943a035",
+  "grpo_minus_sft_pp": 1.0000000000000009,
+  "extra_correct_vs_v1": 84,
+  "beats_v1": true
+}

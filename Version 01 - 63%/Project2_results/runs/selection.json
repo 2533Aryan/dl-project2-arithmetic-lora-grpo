@@ -1,0 +1,15 @@
+{
+  "method": "SFT + GRPO / standard / 30",
+  "adapter": "runs/standard/early",
+  "validation": {
+    "method": "SFT + GRPO / standard / 30",
+    "all": 0.6566666666666666,
+    "easy": 1.0,
+    "medium": 0.79,
+    "hard": 0.18,
+    "invalid": 0,
+    "correct": 197
+  },
+  "adapter_sha256": "ee6f1a3c397e3e8a3c7b81e1d8023380e8b321ae16bb2f7b64e37479f8a7992b",
+  "grpo_minus_sft_pp": 0.0
+}

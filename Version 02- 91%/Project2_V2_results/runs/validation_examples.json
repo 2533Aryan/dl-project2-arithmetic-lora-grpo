@@ -1,0 +1,42 @@
+{
+  "easy correct": {
+    "id": "validation_0000",
+    "expression": "69 - 41",
+    "difficulty": "easy",
+    "answer": "28",
+    "completion": "69 - 41 = 28\nFINAL: 28",
+    "prediction": 28
+  },
+  "medium correct": {
+    "id": "validation_0001",
+    "expression": "17 * 9",
+    "difficulty": "medium",
+    "answer": "153",
+    "completion": "17 * 9 = 153\nFINAL: 153",
+    "prediction": 153
+  },
+  "hard incorrect": {
+    "id": "validation_0003",
+    "expression": "66 * 78 - 26",
+    "difficulty": "hard",
+    "answer": "5122",
+    "completion": "66 * 78 = 5268\n5268 - 26 = 5242\nFINAL: 5242",
+    "prediction": 5242
+  },
+  "hard correct": {
+    "id": "validation_0006",
+    "expression": "(75 - 23) * 7",
+    "difficulty": "hard",
+    "answer": "364",
+    "completion": "75 - 23 = 52\n52 * 7 = 364\nFINAL: 364",
+    "prediction": 364
+  },
+  "medium incorrect": {
+    "id": "validation_0158",
+    "expression": "81 + 9 * 9",
+    "difficulty": "medium",
+    "answer": "162",
+    "completion": "9 * 9 = 81\n81 + 9 = 90\nFINAL: 90",
+    "prediction": 90
+  }
+}

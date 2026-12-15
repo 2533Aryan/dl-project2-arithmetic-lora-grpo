@@ -1,0 +1,13 @@
+python reward.py
+python predict.py frozen --out runs/frozen
+python sft.py --epochs 4 --seed 42
+python grpo.py --out runs/standard --steps 90 --reward standard --seed 42
+python predict.py validate --out runs/standard/early_val --adapter runs/standard/early
+python predict.py validate --out runs/standard/last_val --adapter runs/standard/last
+python grpo.py --out runs/partial --steps 90 --reward partial --seed 42
+python predict.py validate --out runs/partial/early_val --adapter runs/partial/early
+python predict.py validate --out runs/partial/last_val --adapter runs/partial/last
+python baseline.py predict --data validation.csv --output runs/course_frozen/validation.csv
+python baseline.py train --data train.csv --steps 150 --rank 8 --lr 2e-5 --seed 42 --output runs/course
+python baseline.py predict --data validation.csv --output runs/course/validation.csv --adapter runs/course/adapter
+python predict.py submit --adapter runs/final/adapter --out runs/final

@@ -1,0 +1,14 @@
+method,all,easy,medium,hard,invalid,correct
+"Frozen, course prompt (earlier run)",0.4666666666666667,0.95,0.42,0.03,2,140
+Supplied GRPO (earlier run),0.47,0.96,0.43,0.02,0,141
+"V1, direct answer GRPO (earlier run)",0.6566666666666666,1.0,0.79,0.18,0,197
+V2 SFT only (earlier run),0.9266666666666666,1.0,0.99,0.79,0,278
+V2 GRPO uniform 60 (earlier run),0.9366666666666666,1.0,0.99,0.82,0,281
+V3 frozen,0.03,0.07,0.01,0.01,281,9
+"V3 SFT only, epoch 3",0.9766666666666667,1.0,0.97,0.96,0,293
+"V3 GRPO, uniform, step 15",0.98,1.0,0.97,0.97,0,294
+"V3 GRPO, uniform, step 30",0.9833333333333333,1.0,0.98,0.97,0,295
+"V3 GRPO, uniform, step 60",0.9833333333333333,1.0,0.98,0.97,0,295
+"V3 GRPO, weighted, step 15",0.9766666666666667,1.0,0.97,0.96,0,293
+"V3 GRPO, weighted, step 30",0.98,1.0,0.97,0.97,0,294
+"V3 GRPO, weighted, step 60",0.9833333333333333,1.0,0.98,0.97,0,295

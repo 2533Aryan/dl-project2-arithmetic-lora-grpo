@@ -1,0 +1,26 @@
+{
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.18",
+  "cuda": "13.0",
+  "peak_allocated_gib": 4.401324272155762,
+  "seconds": 169.77884807500004,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 42,
+  "steps": 60,
+  "trainable_parameters": 955392,
+  "arm": "uniform",
+  "snapshots": [
+    15,
+    30,
+    60
+  ],
+  "group_size": 8,
+  "temperature": 1.05,
+  "beta": 0.002,
+  "learning_rate": 4e-06,
+  "max_completion_length": 112,
+  "sft_sha256": "453b80aa4e44e6137178aa89b75c2d21605f321d8259771262f96c203590c7d1",
+  "parameter_change_l2": 0.02241217078654709
+}

@@ -1,0 +1,24 @@
+{
+  "epochs": 3,
+  "sft_batch": 8,
+  "steps": 60,
+  "seed": 42,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "prompt": "Calculate {expression}. Write one equation per step, then put the answer on its own line as FINAL: <integer>.",
+  "files": {
+    "steps.py": "71d0e1b216ad8b2fb5e275d94a94b22ca7ed8071df4a88bfb1f89f6a4a3b006f",
+    "predict.py": "c0144d41a95118a077779c19c3b505a2aebe8c8123283040ac7263911295ca92",
+    "sft.py": "834901235b93c57ab3683172c1fe97f68350deb7f5163345d5d7873d2d96c42a",
+    "grpo.py": "d48ffcb74c1557701ce3fd6a7a4402ddd42b4c27cfccab97988951982dc759e4",
+    "workflow.py": "4e65df44ed2e1dec1cb60b5fa6591959ea36ee5c238c7d1d4454957d0ef99500",
+    "reward.py": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db",
+    "prepare.py": "26097127dc351b9acf1f6fbc5d92d50666496c7d352fa52b948996aa13b0ea2a",
+    "references.json": "d48c3ea6201eb49e4fded4898106ba61da89fd92573ff08758435d11f713ad02",
+    "requirements.txt": "fcba8f82f0b9e866e2ac74555bc1abdfcf6cc3ec66fee950474f58e1cf260588",
+    "train.csv": "091ec0cc4610cdcc061d90d5e816e4de31111988b66d01bc0e3e21f4ba3a10c6",
+    "validation.csv": "0c2139d34d23c79f4ba95cef71052e0a715ee4f5d57afa69df458c29d7916731",
+    "test.csv": "f2ecb6f6767e261ddc1e568c4621814af67b9ae1ed87b235e5419ad798da5896",
+    "sample_submission.csv": "8ed3e0255c3d571a26ee80f5bae8130816a1700147b72400639697ecf9c478e8"
+  }
+}

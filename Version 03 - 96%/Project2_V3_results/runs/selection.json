@@ -1,0 +1,18 @@
+{
+  "method": "V3 GRPO, uniform, step 30",
+  "adapter": "runs/uniform/step_30",
+  "validation": {
+    "method": "V3 GRPO, uniform, step 30",
+    "all": 0.9833333333333333,
+    "easy": 1.0,
+    "medium": 0.98,
+    "hard": 0.97,
+    "invalid": 0,
+    "correct": 295
+  },
+  "adapter_sha256": "89d9263524d70ca2ddb436968a7a4d8550fef98a4bde4091c0219125a8aa574e",
+  "grpo_minus_sft_pp": 0.6666666666666599,
+  "extra_correct_vs_v2": 14,
+  "threshold": 285,
+  "export": true
+}

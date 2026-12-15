@@ -1,0 +1,26 @@
+{
+  "all": {
+    "correct": 196,
+    "total": 300,
+    "accuracy": 0.6533333333333333,
+    "invalid": 0
+  },
+  "easy": {
+    "correct": 100,
+    "total": 100,
+    "accuracy": 1.0,
+    "invalid": 0
+  },
+  "medium": {
+    "correct": 79,
+    "total": 100,
+    "accuracy": 0.79,
+    "invalid": 0
+  },
+  "hard": {
+    "correct": 17,
+    "total": 100,
+    "accuracy": 0.17,
+    "invalid": 0
+  }
+}

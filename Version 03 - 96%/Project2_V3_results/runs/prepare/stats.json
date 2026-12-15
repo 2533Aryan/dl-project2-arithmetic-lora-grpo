@@ -1,0 +1,60 @@
+{
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.18",
+  "cuda": "13.0",
+  "peak_allocated_gib": 1.2653608322143555,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 42,
+  "batch": 32,
+  "seconds": 38.18782018899998,
+  "train_sha256": "091ec0cc4610cdcc061d90d5e816e4de31111988b66d01bc0e3e21f4ba3a10c6",
+  "proposed_rows": 900,
+  "rounds": 3,
+  "passes": [
+    {
+      "strategy": "short",
+      "trial": 1,
+      "attempted": 600,
+      "accepted": 572
+    },
+    {
+      "strategy": "short",
+      "trial": 2,
+      "attempted": 28,
+      "accepted": 4
+    },
+    {
+      "strategy": "short",
+      "trial": 3,
+      "attempted": 24,
+      "accepted": 1
+    },
+    {
+      "strategy": "partial products",
+      "trial": 1,
+      "attempted": 300,
+      "accepted": 265
+    },
+    {
+      "strategy": "partial products",
+      "trial": 2,
+      "attempted": 35,
+      "accepted": 5
+    },
+    {
+      "strategy": "partial products",
+      "trial": 3,
+      "attempted": 30,
+      "accepted": 7
+    }
+  ],
+  "accepted": 854,
+  "partial_product_rows": 300,
+  "partial_product_accepted": 277,
+  "accepted_by_difficulty": {
+    "hard": 565,
+    "medium": 289
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "epochs": 4,
+  "steps": 90,
+  "seed": 42,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "prompt": "Calculate {expression}. Use standard order of operations. Reply with only one line in the format FINAL: <integer>.",
+  "files": {
+    "predict.py": "c7d34064799e27f31c10460822a90e6cf13f9f4af9099e9e34dda6e1f75233b5",
+    "sft.py": "ae3d704ec042679a6ae0416ece2259e8edd736b51c9cf7e9eee44c455646ef46",
+    "grpo.py": "dba866455e2c3b85d82165a6b4a5d558976ccf9125c1f10ceba83f31d199f676",
+    "workflow.py": "8a16f72e2c7e1e09e12f9c27ce5c877c6a58fa7fa82678556701e9f8d519a08a",
+    "reward.py": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db",
+    "baseline.py": "a2c29325d8790dc055e6b4c9f8eba487816b46cc3073794dec1ffdea1bcc1284",
+    "requirements.txt": "fcba8f82f0b9e866e2ac74555bc1abdfcf6cc3ec66fee950474f58e1cf260588",
+    "train.csv": "091ec0cc4610cdcc061d90d5e816e4de31111988b66d01bc0e3e21f4ba3a10c6",
+    "validation.csv": "0c2139d34d23c79f4ba95cef71052e0a715ee4f5d57afa69df458c29d7916731",
+    "test.csv": "f2ecb6f6767e261ddc1e568c4621814af67b9ae1ed87b235e5419ad798da5896",
+    "sample_submission.csv": "8ed3e0255c3d571a26ee80f5bae8130816a1700147b72400639697ecf9c478e8"
+  }
+}

@@ -1,0 +1,7 @@
+Expression type,V2 correct,V3 SFT correct,V3 GRPO correct,Net gain vs V2,Total
+a + b,50,50,50,0,50
+a - b,50,50,50,0,50
+a * b,50,50,50,0,50
+a + b * c,49,47,48,-1,50
+(a - b) * c,49,50,50,1,50
+a * b - c,33,46,47,14,50
